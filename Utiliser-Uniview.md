@@ -10,4 +10,4 @@ Il pourra partager une caméra depuis son ordinateur depuis la page « Accès an
 
 L’invité aura à disposition la page « Accès invité ». 
 
-Quand un animateur a une présentation en cours, l’invité aura à sa disposition un bouton « Join » pour accéder la caméra partagée par l’animateur. Automatiquement la page accèdera aussi à l’écran partagé par l’animateur.
+Quand un animateur a une présentation en cours, l’invité aura à sa disposition un bouton « Joindre » pour accéder la caméra partagée par l’animateur. Automatiquement la page accédera aussi à l’écran partagé par l’animateur.
