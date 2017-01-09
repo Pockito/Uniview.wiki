@@ -7,7 +7,7 @@ Uniview est développé par :
 
 Pour l'Université d'Evry Val d'Essonne et l'Université du Temps Libre.
 
-Uniview a pour but de permettre à un maître de conférence ou diffuser sa présentation sur internet ou à un professeur de partager son cours très simplement.
+Uniview a pour but de permettre à un maître de conférence de diffuser sa présentation sur internet ou à un professeur de partager son cours très simplement.
 
 # [[Installer Uniview|Installer-Uniview]]
 
