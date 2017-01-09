@@ -2,7 +2,7 @@
 * [Comment récupérer le code d'Uniview?](#recupererCode)
 
 ## Utiliser Uniview
-* [J'ai un message "unable to get access to your webcam!](#erreurWebcamHttp)
+* [J'ai un message "unable to get access to your webcam"!](#erreurWebcamHttp)
 
 ---
 
@@ -28,4 +28,4 @@ Vous aurez besoin de [Git](https://git-scm.com) pour cloner le projet. Après l'
 
 ### Utiliser Uniview
 
-<h4><a name="erreurWebcamHttp">J'ai un message "unable to get access to your webcam!</a></h4>
+<h4><a name="erreurWebcamHttp">J'ai un message "unable to get access to your webcam"!</a></h4>
