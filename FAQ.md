@@ -66,4 +66,4 @@ Deux cas sont possibles :
 
 Si la qualité vidéo est médiocre, vous pouvez demander à l'animateur de l'améliorer. 
 
-En tant qu'animateur, rendez-vous dans les paramètres de l'extension qu'animateur pour augmenter la qualité du flux vidéo.
+En tant qu'animateur, rendez-vous dans les paramètres de l'extension pour augmenter la résolution ainsi que la bande passante du flux vidéo.
