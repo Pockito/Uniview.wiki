@@ -3,8 +3,9 @@
 
 ## Utiliser Uniview
 
-* [J'ai un message "unable to get access to your webcam"!](#erreurWebcamHttp)
+* [J'ai un message "unable to get access to your webcam"](#erreurWebcamHttp)
 * [J'obtiens le message "La session est suspendue ou terminée" en tant qu'invité.](#erreurRecupDoc)
+* [J'obtiens le message "La session est suspendue ou terminée" en tant qu'animateur.](#erreurRecupDocAnim)
 
 ---
 
@@ -30,19 +31,27 @@ Vous aurez besoin de [Git](https://git-scm.com) pour cloner le projet. Après l'
 
 ### Utiliser Uniview
 
-<h4><a name="erreurWebcamHttp">J'ai un message "unable to get access to your webcam"!</a></h4>
+<h4><a name="erreurWebcamHttp">J'ai un message "unable to get access to your webcam"</a></h4>
 
 Il semble que vous avez installé Uniview sur un serveur HTTP.
 Pour fonctionner correctement, vous devez installer Uniview sur un serveur qui supporte le protocole HTTPS.
 
-<h4><a name="erreurRecupDoc">J'obtiens un message "La session est suspendue ou terminée." en tant qu'invité</a></h4>
+<h4><a name="erreurRecupDoc">J'obtiens un message "La session est suspendue ou terminée." en tant qu'invité.</a></h4>
 
 Ce message d'erreur apparaît lorsque qu'Uniview ne parvient pas à récupérer le partage d'écran de l'animateur.
-Deux cas sont possibles : 
+Trois cas sont possibles : 
 
 * L'animateur n'a pas démarré le partage d'écran.
 * L'animateur a terminé la session.
 * L'animateur rencontre un problème de partage d’écran.
 
+<h4><a name="erreurRecupDocAnim">J'obtiens un message "La session est suspendue ou terminée." en tant qu'animateur.</a></h4>
+
+Ce message d'erreur apparaît lorsque qu'Uniview ne parvient pas à récupérer votre partage d'écran.
+Deux cas sont possibles : 
+
+* Vous n'avez pas installé l'extension Chrome d'Uniview.
+* Vous n'avez pas démarré le partage d'écran.
+* Vous rencontrez un problème sur votre réseau.
 
 
