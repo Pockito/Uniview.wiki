@@ -2,8 +2,9 @@
 * [Comment récupérer le code d'Uniview?](#recupererCode)
 
 ## Utiliser Uniview
-* [J'ai un message "unable to get access to your webcam"!](#erreurWebcamHttp)
 
+* [J'ai un message "unable to get access to your webcam"!](#erreurWebcamHttp)
+* [J'obtiens le message "La session est suspendue ou terminée" en tant qu'invité.](#erreurRecupDoc)
 ---
 
 ### Installer Uniview
@@ -32,4 +33,15 @@ Vous aurez besoin de [Git](https://git-scm.com) pour cloner le projet. Après l'
 
 Il semble que vous avez installé Uniview sur un serveur HTTP.
 Pour fonctionner correctement, vous devez installer Uniview sur un serveur qui supporte le protocole HTTPS.
+
+<h4><a name="erreurRecupDoc">J'obtiens un message "La session est suspendue ou terminée." en tant qu'invité</a></h4>
+
+Ce message d'erreur apparaît lorsque qu'Uniview ne parvient pas à récupérer le partage d'écran de l'animateur.
+Deux cas sont possibles : 
+
+* L'animateur n'a pas démarré le partage d'écran.
+* L'animateur a terminé la session.
+* L'animateur rencontre un problème de partage d’écran.
+
+
 
