@@ -7,6 +7,10 @@
 * [J'obtiens le message "La session est suspendue ou terminée" en tant qu'invité.](#erreurRecupDoc)
 * [J'obtiens le message "La session est suspendue ou terminée" en tant qu'animateur.](#erreurRecupDocAnim)
 
+## Extension Chrome Uniview
+
+* [La qualité de la vidéo est médiocre.](#qualiteVideoNulle)
+
 ---
 
 ### Installer Uniview
@@ -54,4 +58,12 @@ Deux cas sont possibles :
 * Vous n'avez pas démarré le partage d'écran.
 * Vous rencontrez un problème sur votre réseau.
 
+---
 
+### Extension Chrome Uniview
+
+<h4><a name="qualiteVideoNulle">La qualité de la vidéo est médiocre.</a></h4>
+
+Si la qualité vidéo est médiocre, vous pouvez demander à l'animateur de l'améliorer. 
+
+En tant qu'animateur, rendez-vous dans les paramètres de l'extension qu'animateur pour définir la qualité du flux vidéo.
