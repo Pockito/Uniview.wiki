@@ -4,7 +4,7 @@ Un animateur (professeur ou maître de conférence) accède à son espace en se 
 
 Il pourra partager son écran en installant [[Uniview Chrome Extension|Uniview Chrome Extension]] sur Chrome.
 
-Il pourra partager une caméra depuis son ordinateur depuis la page « Accès animateur » en appuyant sur le bouton « Setup New Broadcast ».
+Il pourra partager une caméra depuis son ordinateur depuis la page « Accès animateur » en appuyant sur le bouton « Diffuser en direct ».
 
 ## Invité
 
