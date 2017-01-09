@@ -1,6 +1,13 @@
 ## Installer Uniview
 * [Comment récupérer le code d'Uniview?](#recupererCode)
 
+## Utiliser Uniview
+* [J'ai un message "unable to get access to your webcam!](#erreurWebcamHttp)
+
+---
+
+### Installer Uniview
+
 <h4><a name="recupererCode">Comment récupérer le code d'Uniview?</a></h4>
 Il y a deux possibilités pour récupérer les fichiers d'Uniview : 
  * Cloner le projet : 
@@ -16,3 +23,9 @@ Vous aurez besoin de [Git](https://git-scm.com) pour cloner le projet. Après l'
  Sur la page d'accueil du projet Uniview, cliquez sur "Clone or Download", puis sur "Download ZIP"
 
 <img src="https://github.com/Pockito/Uniview/raw/master/wiki/FAQ/clone_download_popup.jpg" width="265px" height=148px" />
+
+---
+
+### Utiliser Uniview
+
+<h4><a name="erreurWebcamHttp">J'ai un message "unable to get access to your webcam!</a></h4>
