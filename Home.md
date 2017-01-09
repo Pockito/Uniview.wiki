@@ -1,4 +1,4 @@
-![Uniview](https://github.com/Pockito/Uniview/blob/master/images/logo_max.png)
+![Uniview](https://github.com/Pockito/Uniview/blob/master/images/logo_max.jpeg)
 
 Uniview est développé par : 
 * Marvin Alves de Jesus
