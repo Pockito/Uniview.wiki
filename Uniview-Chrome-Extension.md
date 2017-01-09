@@ -12,3 +12,10 @@ L'extension Chrome Uniview permet a un animateur de partager son écran lors d'u
 <img src="https://github.com/Pockito/Uniview/raw/master/wiki/FAQ/extension_installee.JPG" width="700px">
 
 # Utilisation
+
+1. Dans la page des extensions Chrome, cliquez sur "Options" pour l'extension Uniview.
+<img src="https://github.com/Pockito/Uniview/raw/master/wiki/FAQ/extension_installee_cliquer.JPG" width="700px">
+2. Dans la page des options sélectionnez la résolution préférée et la bande passante voulue (laisser par défaut pour une utilisation classique)
+3. Cliquez sur l'icone de l'extension dans la barre Chrome.
+<img src="https://github.com/Pockito/Uniview/raw/master/wiki/FAQ/icone_uniview_chrome.JPG" width="600px">
+4. Cliquez sur "partager" pour diffuser votre écran aux invités.
