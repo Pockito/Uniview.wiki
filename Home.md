@@ -17,3 +17,10 @@ La page wiki [[Installer Uniview|Installer Uniview]] inclut les instructions pou
 
 La page wiki [[Utiliser Uniview|Utiliser-Uniview]] inclut les instructions pour utiliser Uniview.
 
+# [[L'extension Uniview Chrome Extension|Uniview-Chrome-Extension]]
+
+La page wiki [[Uniview Chrome Extension|Uniview-Chrome-Extension]] inclut toutes les informations nécessaires pour l'utilisation de l'extension.
+
+# [[FAQ|FAQ]]
+
+La page wiki [[FAQ|FAQ]] inclut toutes questions et réponses que vous pouvez vous poser.
