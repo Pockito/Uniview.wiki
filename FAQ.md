@@ -29,3 +29,7 @@ Vous aurez besoin de [Git](https://git-scm.com) pour cloner le projet. Après l'
 ### Utiliser Uniview
 
 <h4><a name="erreurWebcamHttp">J'ai un message "unable to get access to your webcam"!</a></h4>
+
+Il semble que vous avez installé Uniview sur un serveur HTTP.
+Pour fonctionner correctement, vous devez installer Uniview sur un serveur qui supporte le protocole HTTPS.
+
