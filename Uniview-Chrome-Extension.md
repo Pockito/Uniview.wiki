@@ -1,1 +1,1 @@
-[TODO]
+L'extension Chrome Uniview permet a un animateur de partager son écran lors d'une session.
